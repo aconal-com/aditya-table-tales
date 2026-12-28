@@ -24,7 +24,7 @@ except ImportError:
     os.system(f"{sys.executable} -m pip install requests")
     import requests
 
-BASE_DIR = Path("/Users/aniket/IdeaProjects/apps/aditya-the-food-critic")
+BASE_DIR = Path(__file__).resolve().parent
 SRC_JSON = BASE_DIR / "aditya.json"
 DATA_DIR = BASE_DIR / "data"
 IMG_DIR  = BASE_DIR / "images"

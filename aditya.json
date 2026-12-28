@@ -4,6 +4,2787 @@
     {
       "geometry": {
         "coordinates": [
+          4.8932584,
+          52.3674002
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-24T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609002f7bb8b1:0xac0f6b8ff2926f25",
+        "location": {
+          "address": "2 4, 1012 WR Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Ovenza Boulangerie"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Visited on",
+            "selected_option": "Weekday"
+          }
+        ],
+        "review_text_published": "Top aesthetics,  good taste.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CP1uEOjzcIlLndzLxgTQPSxXedKWXHKKq5k-gH-c0e0T9KSZDJCGWQv38vQ5Vp2VH8Gj-PEn63iNKtUxG0yUVGMmS8J_oy3zyDwXS8WvT14dPqM9YsdVD1tGFm_FB7l9pmJvge3G7FEnDYc=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.1181585,
+          52.091807
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-19T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c66f44b891f235:0x1c647d4910123fa8",
+        "location": {
+          "address": "Oudegracht aan de Werf 150, 3511 AZ Utrecht, Netherlands",
+          "country_code": "NL",
+          "name": "Gauchos Grill & Steakhouse Utrecht"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Visited on",
+            "selected_option": "Weekday"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Loud, but you can still talk"
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area"
+            ]
+          }
+        ],
+        "review_text_published": "Good food, busy and cozy ambience, friendly customer service.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMshDDgZbyyroVmY0_sV8fTzTiOR4Gqe3TF7McCFn3W_-oM71HDiVkDVPauidTluzmjqLJFN8ViSxF3enM_T7f8Vmn5Bvyiz7Srevb3jAhozCzbNROmsDyTfDi0b1pP4XyXv9v8vB2osfGA=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          3.6259656,
+          51.2754808
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-12-12T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c3628ea93fc177:0xb70d85b4e2dd9085",
+        "location": {
+          "address": "Ketterijstraat 1, 9988 Sint-Laureins, Belgium",
+          "country_code": "BE",
+          "name": "Bakkerij Tom De Wilde"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Takeaway"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Visited on",
+            "selected_option": "Weekend"
+          }
+        ],
+        "review_text_published": "Convenient, good bread options.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CP0hw16Sd0fESaCNQweU2x2m3RGgnUid0IkAjWZatPR9r2TaPENRaNpLX_GmC1TlDGNezdGyS-rfzXA5BGzD1cwVCy9ZSjPDlNeB9zNzG5oyUHlLh0aA8_QtwkOepGro_aDIboEFoi19GDZ=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.240238,
+          47.6217852
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-11-10T13:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x4734fd9aeea45f13:0x73819c8c704aba05",
+        "location": {
+          "address": "Bulevardul Sofia Vicoveanca 107, 720285 Suceava, Romania",
+          "country_code": "RO",
+          "name": "Mandachi Hotel & Spa"
+        },
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COCXnwrOPi0tY9-rHiuCjqUWBm4AxBvImdV_qIvx9siI50aEWfZuusbmGBjee8xPiKwY1tFHpWiIPtoOuwetVhf3NY-2jIxGSjNqQ3PO33nX2IN5gVkhPgccm-6K27dwZ-OnG80eiBUe-5X=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.2355356,
+          47.6536821
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-11-10T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x4734ffc50c621ea1:0x1aed26161a6e350f",
+        "location": {
+          "address": "Str. Zămcii, 727525 Șcheia, Romania",
+          "country_code": "RO",
+          "name": "O-ZONE Restaurant"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Cozy atmosphere,  delicious food.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNv-ljsl57PhiNNNAvcwdPFOVTJOMdT_apG119pB29m9JM4bU8tTYGRBS5AJCVshGQjLaR2N_sQy7Okwtp72Rz8H98PpUteQ2FB52lnVRN978lLLdi9YJarVAxTMESmBUuUgJFxrUlVIENt=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8806012,
+          52.3555795
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-20T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609f014094b45:0x35dcee46605f1904",
+        "location": {
+          "address": "Van Baerlestraat 51, 1071 BJ Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Esh Pitabar"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€50–60"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Just one word - amazing!!!!!\nMust visit.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPXElZlUyM6SWEB75vtDiZmroJ2ZdJOKeeumbXONkOKeUnE36HrwKmFYjmYTuCr-NHis-N_hWcJJAAmQ6rIHH6d2VU-Dw4BMfvYy6Yd9c3m-oGJEnzvXgID9uuZhfGZiSIQ8NHhXoNgDhUK=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          7.15624,
+          50.09607
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-17T14:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47be38fa13ad28e7:0xd656159169652a3d",
+        "location": {
+          "address": "Kirchstraße 10, 56814 Ediger-Eller-Ediger, Germany",
+          "country_code": "DE",
+          "name": "Ristorante Pizzeria Da Francesco"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area"
+            ]
+          }
+        ],
+        "review_text_published": "Delicious, cozy, quick, recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CN-1esjQ4K2ejxeNIzDiS6Ot5n7V7pM4sfLbMqsfEkUWhKA_XEnc3G1DEuaSduMfJNal2cgBWorBjslCQwkqZRhU_5IPGwlOn-hT5ITgcDFMLvaaSahYeuEb8UjbY3wCyHnii9ivJcjCyF1=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          7.0865009,
+          49.9789296
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-17T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47be3aba273fa907:0x408909906c64a893",
+        "location": {
+          "address": "Karolingerstraße 19, 54536 Kröv, Germany",
+          "country_code": "DE",
+          "name": "Bääka Paul Kröv"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations not required"
+          }
+        ],
+        "review_text_published": "Friendly, fresh.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COpQ1BJufenC5K_d7JXO0HfW57d6dXBEoe4jhSdthgJSkEi8gBUzoHjR5fz4VhRW4OOzwQ2S49SGUiiijt81KkevUJhkExRF6oh64WYDPOlgrwi2BY15dwxkg1YoEHywmEnsON-WSMgjkmK=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8925009,
+          52.3648192
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-06T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609eae78f1d07:0xc3041cccf49c4df7",
+        "location": {
+          "address": "Vijzelstraat 30, 1017 HL Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Café-Restaurant De Bazel Amsterdam Centrum"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations recommended"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          }
+        ],
+        "review_text_published": "Good food, quiet ambience, friendly service.  Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPikDKFvOV7eYnl554NwdotYrKg3Fyrq3Sed79uRgN943Xqm9iza7Ggk19QEsb9dmjVTLLfK6imP-ylYPznKuB6-yNVBpRXJghEkMH8r6tyNcyEKVVCHpy60moo3Zhuvr3aXOmiDShMlT5H=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.1909462,
+          52.3671813
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-10-03T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c6172bbc23d219:0x3f5a2811e8f9394d",
+        "location": {
+          "address": "Rimsky-Korssakovweg 21, 1323 LP Almere, Netherlands",
+          "country_code": "NL",
+          "name": "Barbershop Muziekwijk"
+        },
+        "questions": [
+          {
+            "question": "Services",
+            "selected_options": [
+              "Children's cuts",
+              "Hair shape-up",
+              "Beard trim"
+            ]
+          }
+        ],
+        "review_text_published": "Quick, good, convenient, reasonable. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COYkE7nqTolbGTlyWEK9EcZ4qR19tJ4js6oiIckvX6IlKB7pCD9_gHPeReS20wTYUm8mg_ZcZDuslCBFimKluAYnHZMurVephURG6ihzZSXz9XriJDJVEzSTwrB2k6GS9JcQ_MtDRnldBFp=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.1125495,
+          52.0930567
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-28T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c66f9d36c43577:0xa9c0e6ad1796b2d5",
+        "location": {
+          "address": "Vredenburg 36, 3511 BD Utrecht, Netherlands",
+          "country_code": "NL",
+          "name": "nami. ramen bar utrecht"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Good ramen, cozy setup, nice ambience.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CP-KN6niNc5FzhZOXsMohADfouCc3xlP5kxrKvBSRt2JhrgzEdL9E3ylaLv7NKIQ3-WKe6pHuqCJ0X76gGq2R9E2gNawWLTBC4w0aK0dQYH1v5Fzxq3OFGzFkTUpA_bFjmye4rjTqHBMcoC=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CM7DTxXjKynrocWlrEcvHmTttGOapsj0zxMw7mWyANV8mO_giTIC-BGdehE7Z0Ayq0mnKn9vf4MPbfYAJ8_kTgkxLnOMEGLY8pFtUOzHP74MJ0uEGqBc3MTbzEZUE35vJj8TNpcIN8NOGA=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.888694699999999,
+          52.3635435
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-24T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609ebc615f413:0x35d5573bde44987",
+        "location": {
+          "address": "Nieuwe Spiegelstraat 50, 1017 DG Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Lombardo's"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "10-30 min"
+          }
+        ],
+        "review_text_published": "Too Small palce, good for takeaways, delicious burgers.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMBLFOXdcFvRufGodFmEkIOFhpsybaeWnk8s65I2lUIvbkR-gnTRn55Nd0SXTw74j3NaFC1ccYIBm5NAWyZ_n-ukRRigr469qmPz_cOO7-U-jcX_2tc0e9PSy4LIYyTsOAb19-lhD0fQEP9=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.9258072999999998,
+          39.5276405
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-13T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1297ba1c9b4697d9:0x4613a808c3b59920",
+        "location": {
+          "address": "Ma-5018, s/n, 07629 Algaida, Illes Balears, Spain",
+          "country_code": "ES",
+          "name": "Restaurant Santuari de Cura"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Good food, amazing ambience.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMk_jBmUfLcjXhkXwh8oQ0CQX3_2UdQXrjWCNMWYdJrdkGoCiVPp4oW0snhghZfzvU9XMO1FcCDiUXqayUkvb0woaQSLzQzkmN-C1SmR0mj0nrnftUwonAu34ZUBWLZeIO-YAgrYu8yU3_G=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COmuySVH0v250F6vd1V_KlucgPD7k7Lsu4RBXBisqoBJiFJ8Mk6ZJarFPPrxn8iVtJnsN2xPiYUWRXjSbJVWYeQ5Wqdu1UIPVryE0nFsHBcPr2WJjru3K9y688Ba4t7TeirhnzYY3fGR5U=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.2192446,
+          52.369295699999995
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-11T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c617c570f54e21:0xf2611052b7981349",
+        "location": {
+          "address": "Citadel 12, 1315 VK Almere, Netherlands",
+          "country_code": "NL",
+          "name": "30ML Coffee & Food Almere"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Authentic coffee, delicious drinks, cozy atmosphere, quick service. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNgh5h7qQRE9mD3KCPPGesb1vdwN1rHJyFh5fMtn9Wxfpz0Y_fFslfg0ZcUhcost4wI97UHISJWrFkagi9EshRMZ8uMaPxA4UFtFTYj_NH0G9131WLc5ZraMNXZUfFIp_h69gfUoAj7U0vY=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CM8U7qqzDc5klJK8-1LKP-CQGFQvmteqp0cr-UWUJAy3aoY6OqoEQzxdYB97tkzkw5VbSyesQUYclYnJF9e7MxfYOWrfGj4JMjMJlwUo5DvkIEY0nmbGx9oxkg74YSk0yUzQmIIOY4dCGo=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.7175385999999997,
+          39.7676715
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-07T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1297e9ad41f8aae5:0x49c4b06d5f418486",
+        "location": {
+          "address": "Carrer de sa Lluna, 70, 07100 Sóller, Illes Balears, Spain",
+          "country_code": "ES",
+          "name": "Miga de nube"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "What an amazing atmosphere.  Fresh and delicious food, friendly service. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMFsVPofg7xpFyKTMR4rO7vG0TXDB2Ii2A-W7N0oQ4k1bzeXTVCS5ieGaSsGjxMyWUITJPiS6urxim3U6ns9Vn6EaYYtknteaZF_aSKgnHiY5QBiluXG8aobfKj3oXZFQ59YjuuJZ7rVqr4=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COc7vhQuV_kd7Q-MT8MP29nQ8r7idE84NVqKUxjj-gCtGcppofEUYs8F95eV7_DPt3SH6z8v-8VP4pF2Cgn3ZiQmVSdJnmN1e6XzYbJX61AipwHfNLj4K7ev-ovso9a8Inu3OGaovrKo1ey=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          3.0101244,
+          39.642757499999995
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-06T16:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1297c98f74457199:0xf56f6ff7521d51c0",
+        "location": {
+          "address": "Sa Plaça, 9, 07510 Sineu, Illes Balears, Spain",
+          "country_code": "ES",
+          "name": "Bar Cafeteria Sa Gelateria"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          }
+        ],
+        "review_text_published": "Good flavours, nice location.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CP4PU47_zslZCvMtYwQiDOz_R_RMjt4pdQxBvm22rV5SA0Rs6egFHtYBI9Rs3JH6nd6FoGkUKOdWWJ_EIiqOXITXL-D_nUIGFId3Cvm-H9c6c2eFyvy8tzaP1OoL8IKF3khZ7OF9rs9pUpa=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COtpBu1e4Gya9e3p4-oMzMNgHucm9tyVLFIdwOGIRCwCIFLe09cOZ0waOT-q7eFgrKQu4-RD8RcjtoO93NpA3NVc_jK-cgz1SuTLAj3VTWoSSpqbQeBFImTOrszuIMt9DoFCNh0aU3WQ_0z=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          3.0126215999999997,
+          39.642880999999996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-06T14:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1297c9ea75275437:0x38a098580064c4c0",
+        "location": {
+          "address": "Plaça, Es Fossar, 19, 07510 Sineu, Balearic Islands, Spain",
+          "country_code": "ES",
+          "name": "Restaurante PIZZERIA Anima Sineu"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          },
+          {
+            "question": "Parking options",
+            "selected_options": [
+              "Free of charge street parking"
+            ]
+          }
+        ],
+        "review_text_published": "Exceptional.\nDelicious food, super friendly, sweet and quick service.\nWe felt welcome with warmth of the host.\nI'd definitely go again if I ever get a chance.\nThey have a place at the patio which has great view at the centre.\nRecommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNLn9aQ8TD8dW0JDWFXH3BmGJ13hYjQMJ0zBR9cu2sLvbirCP4G7vT5O34YmipJYS-mLI-URveOQP0ikCsh5ImiT9QKpgBrzSdNvrWkZNbLIPWuVFqK4bTAe-6G8oJ3B-HGhXMr1AMPLuBk=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          3.0118479,
+          39.6428286
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-06T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1297c98f467885d1:0xb9e96ebd4e9fcb12",
+        "location": {
+          "address": "Plaça, Es Fossar, 11, 07510 Sineu, Illes Balears, Spain",
+          "country_code": "ES",
+          "name": "Bar Triquet"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Good food, quick amd friendly service,  reasonable prices. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMOhuPlcLcbAbnn6VtqDbesBkzt4cDZ4oo9_Hm45zcDl8gKN0FEYaY0qBefuOWWGkPpwJCO_972y0u3XX0xos7bZYTHALhG9_QjXnNbi8_UpiunkJF21JS1NbVXu1AfBgEVJV1p2jeXJgkW=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPEonHykwUSsz8jfZCFzlv1PJicDVyFGPFOoy0pkqgWWKrD0thQdQu8yaMY8yal_hTJX1FwqiymbXk2-3Z6FDWwVDHCLOTXkBSX5t1QqbWJ50q9MU0Ms-L2jYZPxpiaiHIH7SWiA2Yt4mZQ=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.9262001,
+          39.5271203
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-05T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1297ba1b5fae5585:0xd7af151982075eee",
+        "location": {
+          "address": "Puig de Randa, S/N, 07629 Randa, Balearic Islands, Spain",
+          "country_code": "ES",
+          "name": "Hotel Santuari de Cura"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Location",
+            "rating": 5
+          },
+          {
+            "question": "Parking options",
+            "selected_options": [
+              "Free of charge parking lot"
+            ]
+          }
+        ],
+        "review_text_published": "Just went to the restaurant for dinner with sunset view, worth it. Prices are reasonable,  good food, amazing atmosphere.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMOmnamC8evScdluKXcrmdOUW2iUBueaPp14ItOuFbKdsljrTUTzZL4QjHdM8JEc7x_AqZT0qVSaP5oxfcw1KgyL8p9cE1FosdVtdBpaY2A08XPQDe2jI4KTXqj-vXEaYGM5UtPCV_Tw6Jc=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CM03L0hod272pbpjkT-5nXr2sEybYmxObD_GVIoXO5DPNZLFldQBR7n0G_DA519oB5t7O7pPTKGm1MlGdjJvjIYG9bX6bHfQYXauIA5HC3s-IS-3gVEsB-c77gd3WFyCB7VZtPSXO-m8iCi=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.9124,
+          39.720955599999996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-04T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1297c5b92910f73f:0xc5afc4cfe3e6cf27",
+        "location": {
+          "address": "Carrer del Roser, 5, 07300 Inca, Illes Balears, Spain",
+          "country_code": "ES",
+          "name": "Restaurant Celler Ca'n Lau"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Moderate noise"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people",
+              "Suitable for all group sizes"
+            ]
+          }
+        ],
+        "review_text_published": "Delicious food, friendly customer service.\nOpens on time, quick service - food was tasty!!!\n\nUnique ambience.  Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMwbwVCA7tCovo69MTCYO9ef10LlKkRh92CirfW9TffKzERqb4naiOGgMa0cagZaTqJOTjPQZSTYKTHOHZ0Uc3Ya948y0fflrlUM7HmfJHXlGRl-yGCd6spFXxURyUZcoJ87M656o8xvQP7=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CO9q2zFRnaDx8UhBnQm-Nuf8Qicu5uCZWaNSUCrzTK3BmyDK-k41PPECZO7sBw_WPqgVAaGDI1RBJA1eo_OgD30AbEo7EZRVflXgB0QaMIpMYn8aIMOQ_av4xrz2Qqe2LOXDb8fDvVLUZE1=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          2.6522097,
+          39.570783999999996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-03T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x1297934e1f964111:0xbe51e155ad9ec358",
+        "location": {
+          "address": "Carrer Del Sindicat, 4, Centre, 07002 Palma, Balearic Islands, Spain",
+          "country_code": "ES",
+          "name": "Fika Farina coffee and bakery"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€1–10"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "Up to 10 min"
+          }
+        ],
+        "review_text_published": "Delicious cinnamon buns, small and cozy establishment,  friendly service,  limited but best options only. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COFDd5eYl8Adj9xWW2rEnT9hvEWy2XQsxaFolTT_-OZ7xPKCuVJxzsq6_6kPkM28Bj5CLFqSvKzUtUXAabKJNEMhsYoaqmxhDVdh4FbTuSQu0LVbR2dzhh6UDnnEVxZ0meCDXDFhHRQf19K=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8950945,
+          52.3722737
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-09-01T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609bf8799928b:0x134c20fadefbbe14",
+        "location": {
+          "address": "Damstraat 15, 1012 JL Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "CoCo Bubble Tea Amsterdam Damstraat"
+        },
+        "review_text_published": "Delicious and refreshing bubble tea!!!",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CO24t0IM_TmBcQ8f1lW3yJFPRgPvV588mjkJW7k7RdE4m0pAlWYGaLfCBoOkgXOzgFQmsK_9_qkS6xjHg5Ydu1W1wtC_W1_aBLFe-gdiXXkeIy-k2bvvZfXMgYygcDq0CwACv_JsXdHkkSQ=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.1442592,
+          52.333435599999994
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-28T14:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c613d860a56627:0xbf1dbfa3eb64acdd",
+        "location": {
+          "address": "Strandvonder 6, 1361 AL Almere, Netherlands",
+          "country_code": "NL",
+          "name": "Strandrestaurant Poortdok"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€50–60"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Great view of the beach, delicious food, friendly customer service. Nice terrace to sit diring good weather,  warm cozy area for winters. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPlcCLqGUv9PKD0E_hW2PWtktengYk3naidGubMATLsXUf0oG2omuHpyqQAASOXSjCCAdNRN0dV7ZGBzoa1F_rJKEmSA8j-8DYRIvslZ0Lcyn6zpPyKsyEn48sErjTFtqsr3E_0-sP_TQgJ=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CN7hD7kcvtpkhATdJ-VI1YWr8ZZJcjCjf63VnD_c7opZVckE3fQ8WVwuV_4zyUMo9qVkftW1SxhWG3Hhm2IZypO0W3KK9MfXNCGscyQTab2AtswCIcX3NUHwJ0R2f9gtipA2iMvSipI3UDl=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.215927799999999,
+          52.3688493
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-08-28T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c61741801fa3a7:0x2d3348b9cf8ebf72",
+        "location": {
+          "address": "Zadelmakerstraat 4, 1315 AD Almere, Netherlands",
+          "country_code": "NL",
+          "name": "De Pizzabakkers"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Delivery"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Not sure"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people"
+            ]
+          }
+        ],
+        "review_text_published": "Delicious and authentic taste, the crust amd the taste was perfect. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMZ2CPUJo-oqHe9d0wX__SxElm4LUU2eT67um9FsmIbjbEpfbc_TgDGDYWPbJ9VDB_-zRa5OOk1Ye1W7q4YnYb87KGkLsGr5DUbiyo69o2YONWvWaGWdJIMsdAtR5gc2jnYHLe5PABpXBIW=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COdIQ1UPNlmfcmNPYLYI0jfxqDpy0xvPsH0k3afFB_jv8SeBw1c9X3nHUhvfqAXpDFlsrLe8SZvTLL5YSQqGkyypShbfLvgTRDFKBB3rEtvYHDDYiykf1d2DDPSlCMh3C5HBl14WpfcTFa1=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.2178058,
+          52.367725
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-25T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c616e71f69d3fd:0x3e3506e8c304123a",
+        "location": {
+          "address": "Koetsierbaan 2, 1315 SE Almere, Netherlands",
+          "country_code": "NL",
+          "name": "Bierfabriek Almere"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€60–70"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations recommended"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Loud, but you can still talk"
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area",
+              "Outdoor patio / terrace",
+              "Booth seating"
+            ]
+          }
+        ],
+        "review_text_published": "Food, beers, ambience. You have it all. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMWEqg8XYYX_mwjD2CfyDQ_lRalQyDeTBHgODwdXi15HwIcph9OW7FfPthtSQc1nkcNErKiWHjD6AgLkrTQAMWTZUsSXRvWSDh5OFklu8QLRL358lnFaMFAQGCwgY0U2R-z-iyCVkvj69-d=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COTjNBPRobkk_ZAe__Au1ygrAqQqRqubh3R3ZtEIVXdpwTx6DrUu7BxslL2RWT4gFi3HBWb1q3R9iDzULb9TJksYnX0RQ9WsZtf2mW3fENbC04qt6bWCTUxxujbo2SNNdGh6u1wu8ZlC0UO=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.4705715999999995,
+          51.9209353
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-17T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c435757e1db375:0x277c97329e88d1ca",
+        "location": {
+          "address": "West-Kruiskade 1A, 3014 AH Rotterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Nabe-An Japanese Hot Pot"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€40–50"
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservation required"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Delicious food, good concept, nice ambience, a bit pricey but worth the experience. Service could be improved.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPqXIpWHYO2N9IeepXU-QorH4mYibGdw0lpOqeA6ndllu0vFq09G_3Ef0sq9ZwdSvImlkAHiDewGkMhzbSekNXBS9CEoW5IY-F0Cn2ftLkOHnZv7jhGtbuUEICKsPxFaEQd2i38aJnYEkOO=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8940868,
+          52.3658607
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-16T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c60991815a27ef:0xca772a98564dd748",
+        "location": {
+          "address": "Reguliersdwarsstraat 86, 1017 BN Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Maya, Indian Cuisine & Bar"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Moderate noise"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Delicious food and friendly customer service.  The ambience is too vivid, small setup.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMizl3V1Gk8INh9d_uTgLFgzPRfv862oKytvCBIKE4_UayGy9FABVPwOTypNb2y82KTtqwgY-lgZmUZ54vFle2Cp0m5xCFru5CHXzzk528YzFmShcGKaVdtkRBWVbQEGK5neTCJZxAOoppU=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPEfmu8HcLSZPNmfhWve0rNgEAqvJKKfRP36k-_a6MA3YEkTAXxdqBCuOC_tI65-vvStHdnTkdbJ3pBQBEg1nzoR1yVa5NPabucFKxrFJR0SDu6JooJJUSlxC6PPmFzZVjsSbHmQ8Rrp8CB=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8862299,
+          52.3623932
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-15T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609e94f0b1493:0x609436a6e929ce2f",
+        "location": {
+          "address": "Korte Leidsedwarsstraat 203, 1017 RB Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Mayur"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€50–60"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Very quiet"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people"
+            ]
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area",
+              "Outdoor patio / terrace"
+            ]
+          }
+        ],
+        "review_text_published": "Tasty food, cozy ambience. Fine dining experience so the costs are for the experience not for the food. Good service.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMaKtIzPNeFBgtxmVYRZXzPBzAV05fqUWOpEuoUr10dVUgrypwpV9MEJKcXbl6VTLUFZ0WEfGgnprspqfkBICJ4XsxiV3k_cz9PPaKwyYMkZA3_xiivFpzk1HFptRMWZiR6xlaLWHFbMS8=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPWRgh4eJMzTgbNrYXsAoDe4imy-sMOu6V5LIxo9-XZfFn6hjpZWjGZRGxwo_5YpcbEtKarlyUdmBLUomu0Rom8LkTz7rPRYnzdLsHZxphYXPJsxsm6LSoa-j86ApLkoSIOLiIgKSzh4uI=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.4897848,
+          52.1609688
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-09T18:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c5c6ed31b10ba5:0x42b97d32b62467dc",
+        "location": {
+          "address": "Vrouwenkerkkoorstraat 9, 2312 WP Leiden, Netherlands",
+          "country_code": "NL",
+          "name": "Café 't Praethuys"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Good food, quick service,  nice atmosphere.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CN8VdedUWYXL9fKq8zM_MNSYB36CS1ZktUbznWj6lKORNUUNzMONvvlMroprLJVhpyR-YeiTjvcw5CQ8rhR5wOmZxfWlzUGCEURM2VGXQ5afk8eCMY3JzZqAAyVJxLGtLOa62kkXzIChlXI=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CP6PB53Z6Qo2PF5Wkjk5p4Ut8r3y0Df9pkmxeg5nlM9OIAasK_TtgfqhFgfxoMk2eqHZVJdJAMiwuvJfJaEE366GDpSBLwVKLBBF8KNtOLAs0Rj50CTVk-bIXFi4siuIev7MaRcaUpKdwmr=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.492223,
+          52.1573967
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-09T16:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c5c719a40dfdad:0xfd42fae35a19083f",
+        "location": {
+          "address": "Botermarkt 11, 2311 EM Leiden, Netherlands",
+          "country_code": "NL",
+          "name": "Exclusivithee"
+        },
+        "review_text_published": "Authentic matcha taste, delicious flavors, super friendly and quick customer service.  Must visit.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMEAoFnnWDZVH8zNf3veYE4rPpYutWZCnmcfxymLLwsTVGXaWvb-jwwWgc3l8V9KUc2NszJlQ7NbtPFY7elFNpiooRfJpNlb1hB-X3gi9A7r01hFkqR_bizLCzFJtlfxlz0z6wIwz4MDwU=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNF4vNqnL8XRJyAkr7Zvc6bGD_TZFRdbRLKy5fpmsukFM0QLgTbiUl1-YWnREkyx-ybwrQs0-HxAvV57WvvkqYifeQquFhNc54_2TJGE3Dzv3a9OFcH1FZCeId7f7MM86iImEnAqNo1lUzC=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.4902641,
+          52.159428999999996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-09T14:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c5c74fe14094db:0x278a232a84ecf2a2",
+        "location": {
+          "address": "Aalmarkt 19, 2311 ED Leiden, Netherlands",
+          "country_code": "NL",
+          "name": "Douwe Egberts Café Leiden Aalmarkt 19 \"specialty coffee\""
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€1–10"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people"
+            ]
+          }
+        ],
+        "review_text_published": "Good coffee.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COqvtqxtxpSptf8vg0MP5xcG2ILXO1e92Kt1nRxYpAzAp_LV6f_RqfJ7ahMm95LWt7_OsU62zC5stD6o0bc8HJKM7bRitFNFXaVj3ut6E_WNZnED9rHX1WTcl6GBHiTVqgZu4FHktbCGD5i=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMtcouqhVyD_Us0kUOoXcVpLdSvV4WLMbqja4_z_7LK2f377aJ--wqYmgP4tv9YSLf8ooD4KR1Nd-qyj8NKW6zpmBfkqHRhixY1nCSG_qIprVq1dvgn16kUnb9q53bFa78sI4bRuBklrijG=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.4842887,
+          52.1649812
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-09T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c5c709c1cab1df:0x915cd1e8b9f1e6fb",
+        "location": {
+          "address": "Stationsweg 25, 2312 AS Leiden, Netherlands",
+          "country_code": "NL",
+          "name": "Paco Ciao"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations recommended"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Moderate noise"
+          }
+        ],
+        "review_text_published": "Amazing ambience, lively atmosphere,  delicious food, reasonable prices, good and friendly service. Definitely recommended,  must visit.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNqLGQqtxzoMIt9NL9l9OyL_CRkM1wKZ9rHxaTqydYjpUSJdffpc1_8lSxlRQBzKdESMm4ZzsGBm70C4QhqXNlrLc0y2R9pzekF_nSEbtPyB022tlkQKoV-vJkfZRKPbtKiAoyluGOM7XCV=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CN5cJmUcXbFDBY-ng4Y8nX5zjEu6lZCwbdyA33Ut-lsNLauOtcXUtOH2siPOQ8Roq9jBEdXvcXczyWu7_qWVksfN1DwUdmL8CWrEs8kt5jtyU7dLWy1WFxSt8DQ8TsIvKAWlitlxRLjPRE=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.2177505,
+          52.3705685
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-07-05T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c616e0e43a8f6b:0x420358bb10dcd43e",
+        "location": {
+          "address": "Belfort 12, 1315 VD Almere, Netherlands",
+          "country_code": "NL",
+          "name": "Yamas"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Convenient location, nice ambience, tasty food - portions are a bit small for the cost, but overall good experience.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COfuJMRBczcI-2i1fPStyVL47vEiFWrIfWOXdvR1_WIRRWPXwbFajTlTRYVt4WkT7V8y2twIvMrYahgnLuk6G6OEwXgXCwjjelE9QxTqIqANonRiZEHN2ecaKFzN-caZMwmhnijzylx2jbS=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COcXE9ZwTGektSS0BW0cWfaZGKE_aFr_kqMDUGFJoYLzHaKym2-yHnmBPwXqb-0ZqunQTIjCted0drAfkXlDaO6RDpjAUT-LfXLZNQI-KYKZ8aKW9HoJTYQvVPjAAIpB4AS6IUrckA3-qkG=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8208405,
+          52.326515799999996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-06-28T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c5e1e0df231d29:0x85b23a07d3ea872e",
+        "location": {
+          "address": "Koenenkade 56, 1081 KG Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Meerzicht Farm"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Varies by time/day"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Beautiful place, good food, a bit costly but cost justifies the experience. Recommended for a nice brunch or dinner.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPzUhs65gHUz5WHOIi8sl62fdmI5jwZ16Mt7A8yPffXs2xSpV4gCcLUeRQ9ddO3gyyX-IjotnaHRXOccH4PSyez6AxqAuWKMzDS0voORtMSiK1ZdiEOPH_ExD9MXAlz2yUdC5vBrg5Vhhdc=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.543323099999999,
+          52.4025457
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-06-24T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c5edd2a91eaaab:0xd336211f008e91ed",
+        "location": {
+          "address": "Zeeweg 90, 2051 EC Overveen, Netherlands",
+          "country_code": "NL",
+          "name": "Beachclub Bloomingdale"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€70–80"
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservation required"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Great place, good view, tasty food, convenient.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNKAuXXxkTdcR2gO-zjj0DVMwj6weHX0j0QntPuWU3FxTEM-XftYqgGq_L3z6rn6I3WWymca2iEUykZYTEpDTXhDLUy5S0eD3sVwjYq3d0FNI1L5GONIIT3NtDoVXfhG1KsD0xtP-gNbVGn=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNB_gosuApgOb2CBvmOhlBvKb5Hk3Eypx1VFyJnsxD0pmzRc58BCpsWe-r3KdBN8yLyai-JqfiPg5148X3to4DW-nRpvfxA99xs4sf1mIhKOvi7hJ4nIZj9hY_E64tAGYG4J4wgnxh8Tj8-=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8739918,
+          52.362234699999995
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-06-21T14:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609f5de85c4e5:0x6c93514bb067bebe",
+        "location": {
+          "address": "Overtoom 117, 1054 HE Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Miuz Gelato & Coffee"
+        },
+        "review_text_published": "Delicious gelato, variety of flavors, authentic taste. Queue for the shop, consider wait times.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COOYQXQ9SGTfCtmHhC8a-3UJAalHbzAlRfJo6LQeQMeyTxlg9GbXg9-s_HZVruuE9dJ0VYu76CruV2nCYDZHNdZvKixXE2lDRl_LZSlXpVkpL55Ms2kaqhXadbfqXP4hTU4hhK-8BNS2MNM=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8903697,
+          52.3541418
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-06-21T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c6092ff2c6b5e5:0xf2ca3b534db56c54",
+        "location": {
+          "address": "Eerste Jan Steenstraat 85H, 1072 NE Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Roum Cafe"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area"
+            ]
+          }
+        ],
+        "review_text_published": "Delicious food, small place, not too busy, not super clean.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COxjiknab6GoLNaoueTFQlLGVOFjTMUxIks6x0iRBUJdhGE1u4GGiBGlFMLnjZlIU8kuvf-ZWatATMKQnrxy2cRWZlOgr2TuApIUT88RTnwfoHa6rFQiLsglGO4KMtI02cJRLTGrv_FuDgX=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8894334,
+          52.3668671
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-05-21T12:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609ea0a6cb991:0x9c4d29ed65c6eb89",
+        "location": {
+          "address": "Reguliersdwarsstraat 3-5, 1017 BJ Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Rossini"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 3
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Good food - variety of options, tasty food.\nQuick and friendly service.\nSmall but cozy place. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPrlSvsMXm-iJIato6qgLL_qw3WQxQUn8bmDo634Dbgi7GiuniKlulKsNEw_bAQfJ5DlvLifriCbaohBJSKECNNju2iTIGSAytF2xzv_ctMotudacLY10FnZFfmObsoefWdg2asCkQe0k8N=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMKnaqHvpMvy9pcTWNNSuwW1zsuEiEAUA0IarSP-RDYwL2P_-wRBLeJgW6YMrpXTGdnsIEYAwXvMfN4NStaPuJ_NHdzm-Mt2Y6oVFfByJ_KqHfhqZ6R-xtJhsJ36goMtKeQK2R0GxVYbVE=w600-h450-p",
+          "https://lh3.googleusercontent.com/geougc-cs/ABOP9ptgOQ6SCL_9jnEqBIfovkUEriacYW_ONRPm9n7FYXduv1pIRkH-jEiJxE-B4GV1-XJO-x2zybnRoS_2ov7HVD1C19VeXMtLwYAXN4Pnpi_WoT0rIxdJtSrdi3JdUqHadJHhQykLLchYIBM9=w600-h450-p",
+          "https://lh3.googleusercontent.com/geougc-cs/ABOP9pvfDY_zldbkEWopmonQSxU6Quy8Y1oiTNeuumFFKs31sOfIc4PR--euD6h6DVBSGoKiI40oWumg6N9bdNmuLBOgU0gIVqTOx7L1ymUgPaxkypymf8UMpzzLgqQYGyekJzzuf5dLfquhyJwP=w600-h450-p",
+          "https://lh3.googleusercontent.com/geougc-cs/ABOP9pu3EzF62wMih6JNXRPHdWGnXTqs1BFGatHuG20QzZTgbaxQSMJ6kI9wOcNMU0c6cyHEVA4orKGcWx9aXHAosIarZp1pC24nsrOnZG0qq97LnxNXniXYrtjCk0nRgEKAy7U6SdihWWswH94=w600-h450-p",
+          "https://lh3.googleusercontent.com/geougc-cs/ABOP9psQqV-u2g2nJY9LVYTZK0fQpAHBs-apw54ryfSja-mk41PnaZQsyLN5C_4R_UJmxaKiMcBDHCBNeOERkcw0g1J4hfpPGawQvhdqJu3-NIPMeZKD-QgIndDBJLEW1t9CjXKKqjNuvxEtp2qM=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8804590999999995,
+          52.3557707
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-05-02T12:00:00Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609fa20361559:0x93c774686dfae555",
+        "location": {
+          "address": "Van Baerlestraat 45, 1071 AP Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Best Bread Boba"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 3
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Expensive. Tasty but not exceptional. Quick service, small and cozy.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMvwGXVQ2PYFUMJNJHKam8GSBhkZajn_yw0Uta7_dTz8Ck9ggDZJo2039gtMwOe2kIk6ie97DLr3-fTMVY_QlpVUyBReMaD_uPg-wzcdmMI-FE9Mj74r04S5tLyIDHzjt46ALPHlQNG1Ao-=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CN3AvGrZ-qnQWSKxYwsEqpEBXyGfr9xXJIJNjNinNmI9IkkDz7wVzbqPJ0MfJYwwR2fOaI1kDfdfEigSaL6K_zH7Cflryjs-8Otnkesb5gT2nEJKXBwbhZRmcPweTZ9qq3mAbj636B0bTk=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.6459693,
+          49.7619693
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-26T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47957bc251ba96fd:0xe30c123b4a070bc0",
+        "location": {
+          "address": "Maarstraße 11, 54292 Trier-Nord, Germany",
+          "country_code": "DE",
+          "name": "Falafel Babo"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations not required"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people"
+            ]
+          }
+        ],
+        "review_text_published": "Tasty falafel,  quick and hygieneic service. Convenient. Small sitting area for quick bites.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CM6_zOp4agC9xvG0PUIh9OCA7a3yjiK1jRgNuqJPZTpEvif9geyfev-8AyJ5OPlwWhPGjK_7JXoWb5yLa7PYEgWiIFJ8ec5i3npYFkIC6NxX0i_U_7qjCvydyK1BZaR3rZqKMid1bNnOJuW=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CO-YcFC6rUPrClnq45gXmMLVJBeMaemXatve331K7lpysyOYbFa5stYFG0znzyU0xQB21sXvVP_gYAw92PeO8IICwyLH0htv-AG9Lx-5HD33CV5FIcsog9cZoJKqM9weytO87xt74ZuRCE=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.2361518,
+          50.7359951
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-25T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c3c900015ddb17:0xd13680364be02e1f",
+        "location": {
+          "address": "Beestenmarkt 2, 1500 Halle, Belgium",
+          "country_code": "BE",
+          "name": "Mali's Thai Street Food"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Moderate noise"
+          }
+        ],
+        "review_text_published": "Super delicious and authentic thai food. Friendly customer service. The owner was nice, explained the menu. Small place, sitting outside was nice.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COL1PG0YDUawhsAgoSzrErUxiYVe1sCx8gQRsi2ObaUWbPYeQq-dXwiZlnUW6Wsk7KuTtV37cGLatCdd5e-Vv4I9l1jyZGLkxvLJC-CP9w1C0nvmMDPvDYwg1sWurNZoRofhN6zMR66X4fD=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COp8sQJKktABcB8vDynDjdn80MhWRtyYNMaUQRjTk3OdFuiLNl9qU-7e89QihWCJVNJ6YHT3WxMTxymM8BdBhystmsbCBpZvqAqidd7CChElnkXzPYyXttJwZO_JKzKSiIXtW2KaHFTUyE=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.2188837,
+          52.3748199
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-22T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c617cafe8c6a93:0x4124c4dbc2ea7d92",
+        "location": {
+          "address": "Stationsplein 33, 1315 KT Almere, Netherlands",
+          "country_code": "NL",
+          "name": "Boba Time"
+        },
+        "review_text_published": "Delicious tea, quick service, convenient.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMgslHJlCgwlPy6VtQ70r8bWn8FeM3XFBEWQ7jO7b14V6H3e1QWfH7ywO4NC2oE0wswHDS3CwJOSIz1mz9v1P_gSWrz5dIzOIKFhe5Vo8pVNQBF2Y7OMf-y-0pcjDPLAjE9W9GOxnYU0zsY=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CM0YDV3GlSsXel3boMNcCayEKd38AsQKxAUUAqY1L3TDLzc7b9QYxroONcdkKNVnDKpb0ystRMLcgTY45a36tkMVwhvkmO0nApkZnHn4ke0rm0v5J53rxwEyMvYsoxSe-eiUuD0kc7ByvY=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8947028999999995,
+          52.3750898
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-19T16:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609fa6d457123:0x160da768ed744e46",
+        "location": {
+          "address": "Nieuwendijk 175, 1012 MG Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Amorino Gelato - Amsterdam Nieuwendijk"
+        },
+        "review_text_published": "Delicious ice creams..",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COOtmsdNRCH2jqpw08VOhPd8PklgoaZyqORlI47ew3gGqihEa83nyCyNLSf43_upKFITxe-GYtAAEvFgJJ2KLymK9IOj7kDcUwwt4RY-c7vGiD9geOfw68dX7dOceW7ZeAH3s-tYM79LxxY=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CM5ww8sWX--Smuk8L0-fGfR5xqAEG6NteHTbYABciNpGGwmyrjVAf1FdtxlH9QX3Vrys7pf2BSQ_eyfKiIwr--vGW2lbnyyl8jMNKzivYDHEBKLIlIvrRhcCYZgRoEfr-qcyhpNNEaz4-gT=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.888908,
+          52.370225
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-19T14:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609c17ca14d3b:0xaf285c131bc80e9e",
+        "location": {
+          "address": "Spuistraat 274, 1012 VX Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Hans Egstorf"
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Takeaway"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Other"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people"
+            ]
+          }
+        ],
+        "review_text_published": "Quick amd delicious stroopwafels.  Not too sweet which shows the enhanced flavors.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COXFWLANnHLm8W8c-BpB1cVrdHUPAOLZ-PFFRHMwfpHREKSasNkwq4v08Bq1t0bzsBfZmgy9G--IavSs5t2XWNo3dkMZFHloVTYslWh4Ig-VO8HQwvrUFi7AR0vwl9kt6YekiyL1ssRd_zk=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8911747,
+          52.3689258
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-19T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609267ea1d9b5:0xc025b0cdd5a961df",
+        "location": {
+          "address": "Kalverstraat 139, 1012 WX Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Chatime Amsterdam"
+        },
+        "review_text_published": "Good bubble tea.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPiJxzckwNoz5nwVJYWB0GaJig1kKT8WhaWO1c0_FMDi4zfni_cBOLHEqaHCq1BB9wvq9PyRIvzMD1sX7q-rDLRyEpIBaUrznICGKhK8Vym5n-so-_R_02iZPY92ggcYK9tZzOke8RLOLY=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COLcgzyJpxN0c4s9kx7KJvugdH2xK2yAMODRdSLnBKuVNsoVneLKGi6-Jq1IIi9CfkQdLVIxnuUHkoEu6kyrmisOswcSMT842LglY43QuhycLraXfVMBth0vVuw3kqU7vf5BVO9yGSzf4o=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.8955296,
+          52.3746061
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-15T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c609b879162af5:0xf99bd93006c9b160",
+        "location": {
+          "address": "Beursplein 1, 1012 JW Amsterdam, Netherlands",
+          "country_code": "NL",
+          "name": "Bistro Berlage"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 3
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Loud, but you can still talk"
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area",
+              "Outdoor patio / terrace"
+            ]
+          }
+        ],
+        "review_text_published": "Good food, okay-ish service, great ambience. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNAF9uZje58JpIPP8DrHKwXodanvVtlbtv8NI2wS6e0Wk8fvTXSkWuf-JJ3a-awlobHQVnTavGPOzClb_dFSVq60watZFBVuWDH-kzlp69wR3QCbDmFwWN4pTtACQjQR3m2JuVFBR8T5R0=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMg1k2wdzuD6Sq3F3mMpFFH0g4L4AmSTeM2rdu3xfwC5iEO3c_aNcRbXgy-Bi_VUhWC0I-8ErumOSlO-9p-Mpeq0RxrERYC3cuMF2ZQfZqDrP1Z0h95KPC646yBJoHrNYUBeH2SfwO_ea4=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.8819205,
+          51.9344168
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T14:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47ba452935cb917b:0xa46213cedd38a091",
+        "location": {
+          "address": "Schülerstraße 24, 32756 Detmold, Germany",
+          "country_code": "DE",
+          "name": "Taste of India"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Lunch"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€30–40"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations not required"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people",
+              "9+ people",
+              "Suitable for all group sizes"
+            ]
+          },
+          {
+            "question": "Parking options",
+            "selected_options": [
+              "Paid street parking"
+            ]
+          }
+        ],
+        "review_text_published": "Super delicious food, all the dishes were top notch. Friendly amd warm customer service. Quick turnaround time. Wonderful ambience with nice taste in music. Can say that the taste was authentic Indian.\nHighly recommended if you're in town.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPtJ5iQY7JdNDWPkJY-8p6ifVTapKxD5M2XVrZ9E7oeCmtSYNZl69zEKrXGXnUku-rXAK68j3lszHI6ae-ySjYEzM2JtQD-dSy-gRosJ5VKszTtP_sKkWI2zShcPvrKbdc8JR3oMKe1zoU=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CP45Wa4XwsP0FVdjqypXRIKiMC48RT9uluJzloP8CrF65CUOLb4avrnKAEw6DhxKi0-IA_GqKgPyIWTxGWAFXJiO74A_FfNIqlOSV2Sxf34j8jjiTNHJDBcQDnclLzmH7H4GHv5U47_tZnz=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.8816218,
+          51.9339995
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-05T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x416ffff43f4e5ae7:0x55e3cccf7292a5de",
+        "location": {
+          "address": "Schülerstraße 37, 32756 Detmold, Germany",
+          "country_code": "DE",
+          "name": "Safran House"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations not required"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Delicious food, each item had distinct flavor. Warm customer service,  cozy ambience.  The place exceeded expectations and we would like to visit again. Must visit when in town.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CODYud6BhJIX5n9K7SRZcwzm_VQf2BiJBU2uftaDeq_4594-PXwAicZBpCLYxxMrSAy-eKOfN9AsIvASxEr8rW56BKAnarSLfhVmsPL_6KNKlCBhflZQhanCQTLL3DpN1BneVJRGmqvaSQ7=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          6.7767117,
+          51.2157458
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-04-04T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47b8ca3fbba3919f:0xa863ace97e64013b",
+        "location": {
+          "address": "Friedrichstraße 59A, 40217 Düsseldorf-Stadtbezirk 3, Germany",
+          "country_code": "DE",
+          "name": "Pastahaus Il Mercato"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "€20–30"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations not required"
+          },
+          {
+            "question": "Noise level",
+            "selected_option": "Quiet, easy to talk"
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area"
+            ]
+          },
+          {
+            "question": "Recommendation for vegetarians",
+            "selected_option": "Somewhat recommend"
+          },
+          {
+            "question": "Vegetarian offerings",
+            "selected_options": [
+              "Clearly labelled vegetarian dishes"
+            ]
+          },
+          {
+            "question": "Parking options",
+            "selected_options": [
+              "Paid street parking",
+              "Paid parking garage"
+            ]
+          }
+        ],
+        "review_text_published": "Delicious pasta, friendly customer service, great ambience and location.  Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNonC2acIt9COXaePnZ4vzW0iuLNe0xBCaTd3fn05IZtgn-rbF4tUscAaSv3aYW1IISwPJDesp0gty3yRT_UHn_7EucMHOgzO4nP6nLSUrgXk16P_Mc8CRzTlKkhgx_FWJFq_V5octXDlM2=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMK0oBe1W6Th1yvsWXzfJ9PggJQs6RWI6JTIBjCUTEFBYctrSyrt4Hjwut4YwSaOtuQnL_p5NYae3O1Gj6maorUCvRNhvbHmYXz6zvyAo889sd54mN9nmDQyoPi7OEHiQ8BqkIjocIRQS7J=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          4.869981999999999,
+          52.3050371
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-03-29T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c60b59bbc474cf:0x5a077a476a382a7c",
+        "location": {
+          "address": "Karel Doormanweg 16, 1181 WE Amstelveen, Netherlands",
+          "country_code": "NL",
+          "name": "Indian Street Food & Co."
+        },
+        "questions": [
+          {
+            "question": "Service",
+            "selected_option": "Dine in"
+          },
+          {
+            "question": "Meal type",
+            "selected_option": "Dinner"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "€10–20"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Recommended dishes",
+            "selected_options": [
+              "Chilli Paneer and Chilli Chicken",
+              "Chili Chicken Fried Rice",
+              "Veg Manchurian and Veg Fried Rice",
+              "Chilli Chicken Kathi Roll"
+            ]
+          },
+          {
+            "question": "Vegetarian options",
+            "text_answer": "Mumbai chaat"
+          },
+          {
+            "question": "Parking space",
+            "selected_option": "Somewhat difficult to find parking"
+          },
+          {
+            "question": "Parking options",
+            "selected_options": [
+              "Paid street parking"
+            ]
+          },
+          {
+            "question": "Parking",
+            "text_answer": "Electric Charging Points"
+          }
+        ],
+        "review_text_published": "Delicious food, reasonable prices. Highly recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMh2vHokp48LPSW9VUTOIx9fT4zI2GCSmXaDyPvKSyNSgIppYg9wH4XUnXtsdY9w_3eqnFo2Y-mnmJeGmDat9JODFB31QN0tHSjy30ASm5kVz9lzV1RCd03FEYGN7ZKkKhzj83N=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          72.8605943,
+          19.173807999999998
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-03-16T14:00:00Z",
+        "five_star_rating_published": 4,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3be7b7a80f72df11:0x8c3265f2106eed7d",
+        "location": {
+          "address": "Unit No 07, 2nd Floor, Girnar Apartment, off Western Express Highway, Yashodham, Goregaon East, Mumbai, Maharashtra 400063, India",
+          "country_code": "IN",
+          "name": "Suzette & Kitchen Garden"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "₹1,000–1,200"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 3
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Booth seating"
+            ]
+          }
+        ],
+        "review_text_published": "Delicious food, good service. Has open dining area inside a mall. Recommended for quick and convenient bite.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CN7NuRgU1TBWdj_v-evjVasstXzjsLUL6B6XijoYv3y8pnjpBILOAPe67Bcl5egrgDtV7hEelFBrj-dnSLzVnLEY88ESydkFT6Pd9_a7xzdne8hCJrzATj11JQkqphEC5tknM-SaaKfrA4=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COhOZCQmrbMOgoW1QAyc-RQ-v9mDrm3TBy2Qk8CuCFmlWDRWVPMSreC1bjiwKb872lvOgFJuKgXxK8Vtsuar9JhJl9Cdu52lm3qabHuEPYZ8tx-rfnkLXDtWQG_KQrAYHO0qIdyvaxPfqqQ=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          72.86060259999999,
+          19.1741077
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-03-16T12:00:00Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3be7b7a9c41dbd3f:0x52ea14acbf645457",
+        "location": {
+          "address": "Third Floor, Oberoi Mall General AK Vidya Marg, Western Urban Rd, Yashodham, Goregaon East, Mumbai, Maharashtra 400063, India",
+          "country_code": "IN",
+          "name": "Olive Bistro and Bar"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "₹2,000+"
+          },
+          {
+            "question": "Food",
+            "rating": 3
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 4
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people"
+            ]
+          },
+          {
+            "question": "Seating type",
+            "selected_options": [
+              "Indoor dining area"
+            ]
+          }
+        ],
+        "review_text_published": "Food tasted okay but overpriced. Great ambience for happening night. Loud environment.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMlS62EsxdSObnSgeSLmjflRSJdwcPq4XmareuftUgxNToRxFM4wP_ObB2c8fV9fBrTl4OMd_pjTGkiCSgOvkzkHtXH0IwmUhJlLfmjPSst0b7xQvn6sikRU2tO3LMueUJJjf43nHKyAPQ=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COJCB-UKR6KN2SsIV7q4M2WVCEBEOPQWNyiftmRYe2kmVAXblCzI8XNUAbKQIm_X1a36M9IHUOWClB2vy2l6DoQ-wNr6BZtcoW7VmJpRu1YEhPOf--6GKAnASEkOWIqEenEb56HjDYFFrOK=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          77.712548,
+          12.970836799999999
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-03-10T14:00:00Z",
+        "five_star_rating_published": 3,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3bae13cad98987d9:0x4e4d0a51b0c7d2f3",
+        "location": {
+          "address": "Green Avenue, Plot 1, ITPL Main Rd, EPIP Zone, Brookefield, Bengaluru, Karnataka 560037, India",
+          "country_code": "IN",
+          "name": "The Rameshwaram Cafe @ Brookfield"
+        },
+        "questions": [
+          {
+            "question": "Meal type",
+            "selected_option": "Breakfast"
+          },
+          {
+            "question": "Price per person",
+            "selected_option": "₹200–400"
+          },
+          {
+            "question": "Food",
+            "rating": 4
+          },
+          {
+            "question": "Service",
+            "rating": 5
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 3
+          },
+          {
+            "question": "Recommended dishes",
+            "selected_options": [
+              "Ghee Pudi Masala Dosa Ghee Podi Idly",
+              "Ghee Dosa",
+              "Ghee Masala Dosa",
+              "Sambar",
+              "Garlic Roast"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          },
+          {
+            "question": "Recommendation for vegetarians",
+            "selected_option": "Highly recommend"
+          },
+          {
+            "question": "Vegetarian offerings",
+            "selected_options": [
+              "Menu is all vegetarian"
+            ]
+          },
+          {
+            "question": "Parking space",
+            "selected_option": "Difficult to find parking"
+          }
+        ],
+        "review_text_published": "Good food if you like a lot of butter, for people who prefer less ghee, this could be a big no. Taste was nice, but the hype is much more than the actual experience. Clean place. Recommended as a touristy place not for regular visits.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMuYVKme-TkhKGV4uCs26RhZGmxIYaFDcVzVsWlTtQOWQ8Ai0xAlQxkzb_wnbvP3y15Iasmd0UBpyohbDIHoxojmyY0ZHE_q15hsiTk6DtlQHnVLBtfa6cUr3nidc1yQmouSgjmw8hIMHEK=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CNgWWCAfeFQ5harc-LY0_pCRZqUKqOY736C0btvVRqWvO365ojQGe1gAWJl8IyqDsNdV0GnNuyij_JHUkTmhonXUze0avL9LBcw4XhoneF1WnqhwLKvhihd1eGEvDdJREhg6eEZS5YT5FTF=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          77.7087306,
+          12.982449899999999
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-03-10T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3bae1185a34612b9:0x96315040b659234b",
+        "location": {
+          "address": "2, Rd Number 2, Hoodi, Doddanakundi Industrial Area 2, Seetharampalya, Mahadevapura, Bengaluru, Karnataka 560048, India",
+          "country_code": "IN",
+          "name": "Biergarten"
+        },
+        "review_text_published": "Nice variety of craft beers, delicious food, not too expensive,  great customer service,  recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CP_-koyFBm4tvRWkxbx9m6fcSjS4C5MkNU-h7It5bUyaHt3_5JWNSFbQMcDXhBNnzoukvWa10-El27dJCI_ZAv1yPB5c068o0Q0EbhlrQ6powbrw3WBAg-ydXaudCfwTQWalF1SEUlwdddk=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CMqMX09j3U66RmJGkBKZCb9K1t5IgVA5M4nWWPdjbebz0pYUgRzTFTpD7wEkZTQACVYv0A3b0UxHnxmBrsaonn4SJ6V0NAv8OZ8T4S4Anl67p3FwFJ9KHIinm33rjdNwR4CNIiXo4ebzai7=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          77.733161,
+          12.9886121
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "date": "2026-03-08T12:00:00Z",
+        "five_star_rating_published": 5,
+        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3bae11ab241014db:0xfa8df69bef4eae69",
+        "location": {
+          "address": "Unit No.06, Second Floor No.18, TOWER-B, Primeco Union City, Hobli, Sadara Mangala Industrial Area, Sadaramangala, Krishnarajapuram, Bengaluru, Karnataka 560048, India",
+          "country_code": "IN",
+          "name": "Underdoggs Whitefield"
+        },
+        "questions": [
+          {
+            "question": "Price per person",
+            "selected_option": "₹2,000+"
+          },
+          {
+            "question": "Food",
+            "rating": 5
+          },
+          {
+            "question": "Service",
+            "rating": 4
+          },
+          {
+            "question": "Atmosphere",
+            "rating": 5
+          },
+          {
+            "question": "Reservation",
+            "selected_option": "Reservations recommended"
+          },
+          {
+            "question": "Group size",
+            "selected_options": [
+              "1 person",
+              "2 people",
+              "3-4 people",
+              "5-8 people",
+              "9+ people",
+              "Suitable for all group sizes"
+            ]
+          },
+          {
+            "question": "Wait time",
+            "selected_option": "No wait"
+          }
+        ],
+        "review_text_published": "Amazing atmosphere,  justice to sports cafe by keeping multiple screens and music, delicious food. Service is a bit slow due to crowd but is not a dealbreaker. Recommended.",
+        "photos": [
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-COcYtWQ4oVz8Q5vf2YzfuorL8T_Rue1QtoL7b2ZcOhVlXDdsXvXg7xttquA3vOdKXiVBNh0HK2ZwMtT7CK-zbnyn90Qji89obwdicXJD8loy-oC7nwZUo_ZXzAa-33ws5SMpXjRtlH9td_P=w600-h450-p",
+          "https://lh3.googleusercontent.com/gps-cs/AAjk-CPd0NmAjEce7qQOSNph_1bVHogTe1Ke1HHpGdVUb3VhoCSQR37bTUYDv2IJ0P-T4n7ynBKk9ABBMSX11ubKtjnukCGJuanEzHYucq1R-d-VygTg6Ur9rVB-QXKqZvW2pIxZdGm4QkaSyJZ1=w600-h450-p"
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           4.8985567,
           52.3661654
         ],
@@ -654,68 +3435,6 @@
           "https://lh3.googleusercontent.com/geougc-cs/ABOP9pvXpWNToITWCgI6UjLxiUWRSrXaC-BKOn2jf-PJ_S3bPMHlPgdaIcCJkHuFNktFwzKQ39mzKPj54vUjSM4njDsYX-fa2d91VbV0Rqrgq7Je8ryINn8NcaJ6yiWZDvY1AcG_90qBHWXL4C1S=w600-h450-p",
           "https://lh3.googleusercontent.com/geougc-cs/ABOP9pvTdpKLLbGCU0OGh9fqbqZgCuU6OjVmlhbpkRtx2GXw_SJ9VGBMUMwEJoNhgRDeGmHYAl7tIvSC0zdzmTqhFWd36VMSjfdIlvKL5h_NnLUjSoMfrFGqECGiNzbPxbfCslOK4qEz0rLfGKGF=w600-h450-p",
           "https://lh3.googleusercontent.com/geougc-cs/ABOP9ptdqBXTIFQKjvsJcFWomeV_EQsOeJnrBET55JtCha5s42jQorkxbPHFMpCNhb0-SE0QI0sLpTmyJrkconKjomacGl_4ycbFETMDfgW9T4t04uDV1TYdPV-qZz6vULfPLbR4TFkk4zV71gc6=w600-h450-p"
-        ]
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          4.8894334,
-          52.3668671
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "date": "2026-01-27T18:57:21.465902Z",
-        "five_star_rating_published": 4,
-        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x9c4d29ed65c6eb89",
-        "location": {
-          "address": "Reguliersdwarsstraat 3-5, 1017 BJ Amsterdam, Netherlands",
-          "country_code": "NL",
-          "name": "Rossini"
-        },
-        "questions": [
-          {
-            "question": "Price per person",
-            "selected_option": "€30–40"
-          },
-          {
-            "question": "Food",
-            "rating": 4
-          },
-          {
-            "question": "Service",
-            "rating": 5
-          },
-          {
-            "question": "Atmosphere",
-            "rating": 3
-          },
-          {
-            "question": "Noise level",
-            "selected_option": "Quiet, easy to talk"
-          },
-          {
-            "question": "Group size",
-            "selected_options": [
-              "1 person",
-              "2 people",
-              "3-4 people",
-              "5-8 people"
-            ]
-          },
-          {
-            "question": "Wait time",
-            "selected_option": "No wait"
-          }
-        ],
-        "review_text_published": "Good food - variety of options, tasty food.\nQuick and friendly service.\nSmall but cozy place. Recommended.",
-        "photos": [
-          "https://lh3.googleusercontent.com/geougc-cs/ABOP9ptgOQ6SCL_9jnEqBIfovkUEriacYW_ONRPm9n7FYXduv1pIRkH-jEiJxE-B4GV1-XJO-x2zybnRoS_2ov7HVD1C19VeXMtLwYAXN4Pnpi_WoT0rIxdJtSrdi3JdUqHadJHhQykLLchYIBM9=w600-h450-p",
-          "https://lh3.googleusercontent.com/geougc-cs/ABOP9pvfDY_zldbkEWopmonQSxU6Quy8Y1oiTNeuumFFKs31sOfIc4PR--euD6h6DVBSGoKiI40oWumg6N9bdNmuLBOgU0gIVqTOx7L1ymUgPaxkypymf8UMpzzLgqQYGyekJzzuf5dLfquhyJwP=w600-h450-p",
-          "https://lh3.googleusercontent.com/geougc-cs/ABOP9pu3EzF62wMih6JNXRPHdWGnXTqs1BFGatHuG20QzZTgbaxQSMJ6kI9wOcNMU0c6cyHEVA4orKGcWx9aXHAosIarZp1pC24nsrOnZG0qq97LnxNXniXYrtjCk0nRgEKAy7U6SdihWWswH94=w600-h450-p",
-          "https://lh3.googleusercontent.com/geougc-cs/ABOP9psQqV-u2g2nJY9LVYTZK0fQpAHBs-apw54ryfSja-mk41PnaZQsyLN5C_4R_UJmxaKiMcBDHCBNeOERkcw0g1J4hfpPGawQvhdqJu3-NIPMeZKD-QgIndDBJLEW1t9CjXKKqjNuvxEtp2qM=w600-h450-p"
         ]
       },
       "type": "Feature"
@@ -2522,39 +5241,6 @@
           "https://lh3.googleusercontent.com/geougc-cs/ABOP9psIUvV62kUnBGd4Ihl0sF39q5-sWZbN3j090H-gXkA7PeVcwBlOBMlq0LVDYAro_eFBik0BVBflIvBxey_RntCGH1OuPEEQKAknzCI0EUrVVL6o8TcecNDde87oqv_d34c2NY2Td69njoC2=w600-h450-p",
           "https://lh3.googleusercontent.com/geougc-cs/ABOP9ptBejhb8UUgeq0hAeKhakMmfiOLQckzPM79SjZdttCTSNOULKkzg_1bsKIhtMZGmTjFQzZZ7zfuwSPMj2UVs4LUZRQnE6HiR961JVCGKIxUE4SRQlJJM6454Ft-wVV-cx0qN9oWa5YGS_sb=w600-h450-p",
           "https://lh3.googleusercontent.com/geougc-cs/ABOP9ps6fNCsXeQnN066ZxeUkaBa1ggyueKseeH-jG32utsWg8zoi_jwDdHg22QdGszFm-7eyQJr3QAsCXm-FLr9hTuH9ScaGUqyd7pkVuHkef2kCl_SHVL-cYmgtqKtIVA9rgoLyA6-yqwBTxCs=w600-h450-p"
-        ]
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          5.1184907,
-          52.3274961
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "date": "2025-10-13T08:51:33.122085Z",
-        "five_star_rating_published": 5,
-        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x3f5a2811e8f9394d",
-        "location": {
-          "address": "Rimsky-Korssakovweg 21, 1323 LP Almere, Netherlands",
-          "country_code": "NL",
-          "name": "Barbershop Muziekwijk"
-        },
-        "questions": [
-          {
-            "question": "Services",
-            "selected_options": [
-              "Children's cuts",
-              "Hair shape-up",
-              "Beard trim"
-            ]
-          }
-        ],
-        "photos": [
-          "https://lh3.googleusercontent.com/geougc-cs/ABOP9pvs7xe1jINVcBjtG6RUnEWMSLN4Ratw_Kt59Kpc7Xo9xpWHg9Lw09q8avjez7lNTauXmzQLJQ-8Ruo7wVNy7RIvWS1iN0VNB45nW-qBDMgY50FwMmtTAzcAJaBfyy_ZUKOORPQg8ieqiKE=w1200-h900-p"
         ]
       },
       "type": "Feature"
@@ -10727,90 +13413,6 @@
               "Vegetarian options"
             ]
           }
-        ]
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          4.869982,
-          52.3050371
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "date": "2024-04-22T16:06:40.210414Z",
-        "five_star_rating_published": 5,
-        "google_maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x5a077a476a382a7c",
-        "location": {
-          "address": "Karel Doormanweg 16, 1181 WE Amstelveen, Netherlands",
-          "country_code": "NL",
-          "name": "Indian Street Food & Co."
-        },
-        "questions": [
-          {
-            "question": "Service",
-            "selected_option": "Dine in"
-          },
-          {
-            "question": "Meal type",
-            "selected_option": "Dinner"
-          },
-          {
-            "question": "Price per person",
-            "selected_option": "€10–20"
-          },
-          {
-            "question": "Food",
-            "rating": 5
-          },
-          {
-            "question": "Service",
-            "rating": 5
-          },
-          {
-            "question": "Atmosphere",
-            "rating": 5
-          },
-          {
-            "question": "Recommended dishes",
-            "selected_options": [
-              "Chicken Kathi Roll",
-              "Chilli Paneer and Chilli Chicken",
-              "Veg Manchurian and Veg Fried Rice",
-              "Chili Chicken Fried Rice"
-            ]
-          },
-          {
-            "question": "Vegetarian options",
-            "text_answer": "Mumbai chaat"
-          },
-          {
-            "question": "Parking space",
-            "selected_option": "Somewhat difficult to find parking"
-          },
-          {
-            "question": "Parking options",
-            "selected_options": [
-              "Paid street parking"
-            ]
-          },
-          {
-            "question": "Parking",
-            "text_answer": "Electric Charging Points"
-          },
-          {
-            "question": "Can you share more about these topics?",
-            "selected_options": [
-              "Vegetarian options",
-              "Parking"
-            ]
-          }
-        ],
-        "review_text_published": "Great food.",
-        "photos": [
-          "https://lh3.googleusercontent.com/geougc-cs/ABOP9ptBUzbv0swg67YV6_DJR40OTO9Im83MywDJ7-_oS3ophlWHm7_0NA66IK0aip4Xl72JikX_Patr73iZKeJCgHQP2azQp46O4lNV3i7q_C3RrRhCtfMBBOh41tj86yKDQViakCK_=w1200-h900-p"
         ]
       },
       "type": "Feature"
